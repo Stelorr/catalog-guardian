@@ -121,3 +121,10 @@ npm run test:stale -- <shop>.myshopify.com   # interactive: edit a metafield in 
 - **No job queue.** A scan runs inside the web process, and applying many fixes holds one request open. The review page shows the first 200 rows of each list.
 - **SQLite is for local development.** A hosted deployment needs a production database (change the Prisma provider).
 - **The Issues page bulk fix** sets one typed value on the selected rows and does not run the stale check that applying proposals does.
+
+
+How I used Claude Code
+
+I built Catalog Guardian with Claude Code over about ten days in November 2026. I set the product direction: move from only reporting problems to fixing them, require merchant approval, and limit version 1 to formatting fixes.
+
+A CLAUDE.md file held the project rules. The UI uses Polaris web components, fixes are proposed only when certain, and approved fixes are rechecked before writing. It also called for tests, lint and a build after every change. I connected Shopify's developer MCP server for platform work.
