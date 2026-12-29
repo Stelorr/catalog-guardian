@@ -128,3 +128,7 @@ How I used Claude Code
 I built Catalog Guardian with Claude Code over about ten days in November 2026. I set the product direction: move from only reporting problems to fixing them, require merchant approval, and limit version 1 to formatting fixes.
 
 A CLAUDE.md file held the project rules. The UI uses Polaris web components, fixes are proposed only when certain, and approved fixes are rechecked before writing. It also called for tests, lint and a build after every change. I connected Shopify's developer MCP server for platform work.
+
+![Dashboard](docs/screenshots/00-dashboard.png)
+![Proposed fixes](docs/screenshots/01-proposed-fixes.png)
+![Applied and flagged](docs/screenshots/02-applied-and-flagged.png)
