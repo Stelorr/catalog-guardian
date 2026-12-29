@@ -132,3 +132,6 @@ A CLAUDE.md file held the project rules. The UI uses Polaris web components, fix
 ![Dashboard](docs/screenshots/00-dashboard.png)
 ![Proposed fixes](docs/screenshots/01-proposed-fixes.png)
 ![Applied and flagged](docs/screenshots/02-applied-and-flagged.png)
+
+## Design
+[Figma component set](https://www.figma.com/design/t5dMAEG95YpckSJnzfRMnS)
