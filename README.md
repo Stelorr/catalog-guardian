@@ -123,7 +123,7 @@ npm run test:stale -- <shop>.myshopify.com   # interactive: edit a metafield in 
 - **The Issues page bulk fix** sets one typed value on the selected rows and does not run the stale check that applying proposals does.
 
 
-How I used Claude Code
+## How I used Claude Code
 
 I built Catalog Guardian with Claude Code over about ten days in November 2026. I set the product direction: move from only reporting problems to fixing them, require merchant approval, and limit version 1 to formatting fixes.
 
